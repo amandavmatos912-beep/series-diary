@@ -1,0 +1,18 @@
+SERIES DIARY — PACOTE PWA
+
+Arquivos:
+- index.html: aplicativo original com metadados PWA e registro do service worker.
+- manifest.webmanifest: nome, ícones, cores e modo de exibição.
+- service-worker.js: cache básico do app shell para permitir reabertura offline depois da primeira visita.
+- icons/: ícones 192px e 512px.
+
+INSTALAÇÃO:
+1. Publique o conteúdo desta pasta em um serviço de hospedagem HTTPS (por exemplo, GitHub Pages).
+2. Abra o endereço HTTPS no Chrome do Android.
+3. Use o menu do Chrome > Instalar app (ou Adicionar à tela inicial, conforme a versão).
+
+IMPORTANTE:
+- Não abra o index.html diretamente pelo WhatsApp/gerenciador de arquivos para instalar: PWA precisa de HTTPS ou localhost.
+- Mantenha o mesmo domínio/endereço depois de começar a usar. O armazenamento IndexedDB fica associado à origem do site.
+- Antes de migrar para a versão hospedada, exporte um backup pelo menu Ajustes do app antigo, se já tiver dados cadastrados.
+- O service worker guarda o esqueleto do app; fontes externas do Google e recursos externos podem precisar de internet.
